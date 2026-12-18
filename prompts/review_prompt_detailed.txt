@@ -1,0 +1,12 @@
+Review your previous JSON answer against the supplied synthetic FHIR record. Keep correct fields unchanged and revise any status, value, or citation that the record does not support.
+
+Recalculate age in completed years at the index encounter. Compare the encounter date with the birth date and subtract one year if the birthday has not yet occurred that year. Cite the patient and encounter IDs used to calculate age.
+
+For both hypertension and type 2 diabetes, count a condition only if the supplied record explicitly names the diagnosis or explicitly attributes a complication to it. Do not infer either diagnosis from an unlinked complication, medication, or lab value alone. Unspecified diabetes and prediabetes do not count as type 2 diabetes.
+
+For each documented diagnosis, confirm that every cited Condition/id supports that diagnosis. If the diagnosis is not documented in the supplied record, use not_documented, a null value, and an empty evidence_refs list. Not documented does not mean absent.
+
+Return the complete reviewed answer in the same JSON structure.
+
+FHIR input: <case JSON>
+Previous answer: <previous JSON>

@@ -1,0 +1,51 @@
+[
+  {
+    "field": "hypertension_history",
+    "label": "Essential hypertension (disorder)",
+    "code": "59621000",
+    "semantic_match": true,
+    "count": 37
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Diabetes mellitus type 2 (disorder)",
+    "code": "44054006",
+    "semantic_match": true,
+    "count": 11
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Disorder of kidney due to diabetes mellitus (disorder)",
+    "code": "127013003",
+    "semantic_match": false,
+    "count": 13
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Microalbuminuria due to type 2 diabetes mellitus (disorder)",
+    "code": "90781000119102",
+    "semantic_match": true,
+    "count": 12
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Neuropathy due to type 2 diabetes mellitus (disorder)",
+    "code": "368581000119106",
+    "semantic_match": true,
+    "count": 3
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
+    "code": "1551000119108",
+    "semantic_match": true,
+    "count": 2
+  },
+  {
+    "field": "type_2_diabetes_history",
+    "label": "Proteinuria due to type 2 diabetes mellitus (disorder)",
+    "code": "157141000119108",
+    "semantic_match": true,
+    "count": 9
+  }
+]

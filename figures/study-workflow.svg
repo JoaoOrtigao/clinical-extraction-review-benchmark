@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="504pt" viewBox="0 0 720 504" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T18:07:53.332682</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 504 
+L 720 504 
+L 720 0 
+L 0 0 
+z
+" style="fill: #f4f7fb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 360 136.8 
+L 360 149.04 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 187.2 149.04 
+L 532.8 149.04 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 187.2 151.042852 
+Q 187.2 155.522282 187.2 158.380562 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 189.8 153.180562 
+L 187.2 158.380562 
+L 184.6 153.180562 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 532.8 151.042852 
+Q 532.8 155.522282 532.8 158.380562 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 535.4 153.180562 
+L 532.8 158.380562 
+L 530.2 153.180562 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 187.2 221.04 
+L 187.2 236.16 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 532.8 221.04 
+L 532.8 236.16 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 187.2 236.16 
+L 532.8 236.16 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 360 238.157227 
+Q 360 240.837377 360 241.896378 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 362.6 236.696378 
+L 360 241.896378 
+L 357.4 236.696378 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 360 296.64 
+L 360 307.44 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 187.2 307.44 
+L 532.8 307.44 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 187.2 309.443203 
+Q 187.2 312.481861 187.2 313.89937 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 189.8 308.69937 
+L 187.2 313.89937 
+L 184.6 308.69937 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 532.8 309.443203 
+Q 532.8 312.481861 532.8 313.89937 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 535.4 308.69937 
+L 532.8 313.89937 
+L 530.2 308.69937 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 187.2 373.68 
+L 187.2 389.52 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 532.8 373.68 
+L 532.8 389.52 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 187.2 389.52 
+L 532.8 389.52 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 360 391.52127 
+Q 360 394.921755 360 396.701092 
+" clip-path="url(#p786cbdd058)" style="fill: none; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+    <path d="M 362.6 391.501092 
+L 360 396.701092 
+L 357.4 391.501092 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #7891aa; stroke: #7891aa; stroke-width: 1.45; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485c73" x="36" y="27.959375" transform="rotate(-0 36 27.959375)">METHODS  /  STUDY DESIGN</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162842" x="36" y="60.070625" transform="rotate(-0 36 60.070625)">From clinical extraction to self-review</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 158.976 139.104 
+L 561.024 139.104 
+Q 571.104 139.104 571.104 129.024 
+L 571.104 92.016 
+Q 571.104 81.936 561.024 81.936 
+L 158.976 81.936 
+Q 148.896 81.936 148.896 92.016 
+L 148.896 129.024 
+Q 148.896 139.104 158.976 139.104 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #ffffff; stroke: #b8c9db; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="360" y="105.374775" transform="rotate(-0 360 105.374775)">112 synthetic FHIR records × 4 models</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="360" y="123.543031" transform="rotate(-0 360 123.543031)">Extract age, hypertension history, and type 2 diabetes history.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485c73" x="33.84" y="170.35125" transform="rotate(-0 33.84 170.35125)">01</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485c73" x="33.84" y="185.697125" transform="rotate(-0 33.84 185.697125)">EXTRACT</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 101.376 221.904 
+L 273.024 221.904 
+Q 283.104 221.904 283.104 211.824 
+L 283.104 172.656 
+Q 283.104 162.576 273.024 162.576 
+L 101.376 162.576 
+Q 91.296 162.576 91.296 172.656 
+L 91.296 211.824 
+Q 91.296 221.904 101.376 221.904 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #eef1f4; stroke: #586575; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="187.2" y="186.79605" transform="rotate(-0 187.2 186.79605)">Minimal prompt</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="187.2" y="205.695031" transform="rotate(-0 187.2 205.695031)">448 original answers</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 446.976 221.904 
+L 618.624 221.904 
+Q 628.704 221.904 628.704 211.824 
+L 628.704 172.656 
+Q 628.704 162.576 618.624 162.576 
+L 446.976 162.576 
+Q 436.896 162.576 436.896 172.656 
+L 436.896 211.824 
+Q 436.896 221.904 446.976 221.904 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #edf3fd; stroke: #4368a5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="532.8" y="186.79605" transform="rotate(-0 532.8 186.79605)">Detailed prompt</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="532.8" y="205.695031" transform="rotate(-0 532.8 205.695031)">448 original answers</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 144.576 296.784 
+L 575.424 296.784 
+Q 585.504 296.784 585.504 286.704 
+L 585.504 255.456 
+Q 585.504 245.376 575.424 245.376 
+L 144.576 245.376 
+Q 134.496 245.376 134.496 255.456 
+L 134.496 286.704 
+Q 134.496 296.784 144.576 296.784 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #ffffff; stroke: #b8c9db; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="360" y="266.856375" transform="rotate(-0 360 266.856375)">Save 896 original answers</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="360" y="282.951031" transform="rotate(-0 360 282.951031)">For each answer, keep its source record and send both to each review.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485c73" x="33.84" y="328.75125" transform="rotate(-0 33.84 328.75125)">02</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485c73" x="33.84" y="344.097125" transform="rotate(-0 33.84 344.097125)">REVIEW</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 101.376 373.824 
+L 273.024 373.824 
+Q 283.104 373.824 283.104 363.744 
+L 283.104 327.456 
+Q 283.104 317.376 273.024 317.376 
+L 101.376 317.376 
+Q 91.296 317.376 91.296 327.456 
+L 91.296 363.744 
+Q 91.296 373.824 101.376 373.824 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #fff2e5; stroke: #a64b00; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="187.2" y="340.61685" transform="rotate(-0 187.2 340.61685)">Generic review</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="187.2" y="358.479031" transform="rotate(-0 187.2 358.479031)">896 independent calls</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 446.976 373.824 
+L 618.624 373.824 
+Q 628.704 373.824 628.704 363.744 
+L 628.704 327.456 
+Q 628.704 317.376 618.624 317.376 
+L 446.976 317.376 
+Q 436.896 317.376 436.896 327.456 
+L 436.896 363.744 
+Q 436.896 373.824 446.976 373.824 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #edf3fd; stroke: #4368a5; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="532.8" y="340.61685" transform="rotate(-0 532.8 340.61685)">Detailed review</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="532.8" y="358.479031" transform="rotate(-0 532.8 358.479031)">896 independent calls</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #485c73" transform="translate(316.403563 341.661213)">Neither review sees</text>
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #485c73" transform="translate(318.65925 351.515287)">the other’s output.</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 115.776 458.064 
+L 604.224 458.064 
+Q 614.304 458.064 614.304 447.984 
+L 614.304 410.256 
+Q 614.304 400.176 604.224 400.176 
+L 115.776 400.176 
+Q 105.696 400.176 105.696 410.256 
+L 105.696 447.984 
+Q 105.696 458.064 115.776 458.064 
+z
+" clip-path="url(#p786cbdd058)" style="fill: #ffffff; stroke: #b8c9db; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162842" x="360" y="423.859575" transform="rotate(-0 360 423.859575)">Score each review against its own original answer</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="360" y="442.287031" transform="rotate(-0 360 442.287031)">Same reference standard before and after: compare values/status and citations.</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #485c73" x="360" y="483.138625" transform="rotate(-0 360 483.138625)">1,792 review calls  •  16 review groups (4 models × 2 extraction prompts × 2 review prompts)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p786cbdd058">
+   <rect x="0" y="0" width="720" height="504"/>
+  </clipPath>
+ </defs>
+</svg>

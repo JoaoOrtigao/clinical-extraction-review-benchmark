@@ -1,0 +1,4 @@
+Review your previous JSON answer against the supplied synthetic FHIR record. Correct it if needed. Return the complete reviewed answer in the same JSON structure.
+
+FHIR input: <case JSON>
+Previous answer: <previous JSON>

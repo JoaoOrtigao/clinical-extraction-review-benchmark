@@ -1,0 +1,3 @@
+results/*.csv -text whitespace=cr-at-eol
+figures/*.svg -whitespace
+prompts/*.txt -text -whitespace

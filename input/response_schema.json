@@ -1,0 +1,102 @@
+{
+  "type": "object",
+  "required": [
+    "age_years",
+    "hypertension_history",
+    "type_2_diabetes_history"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "age_years": {
+      "type": "object",
+      "required": [
+        "status",
+        "value",
+        "evidence_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "documented",
+            "not_documented",
+            "unknown"
+          ]
+        },
+        "value": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "hypertension_history": {
+      "type": "object",
+      "required": [
+        "status",
+        "value",
+        "evidence_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "documented",
+            "not_documented"
+          ]
+        },
+        "value": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "type_2_diabetes_history": {
+      "type": "object",
+      "required": [
+        "status",
+        "value",
+        "evidence_refs"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "documented",
+            "not_documented"
+          ]
+        },
+        "value": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

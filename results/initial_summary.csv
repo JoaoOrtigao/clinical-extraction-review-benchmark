@@ -1,0 +1,33 @@
+model,model_name,arm,field,fields,request_count,valid_json,request_errors,warm_median_seconds,value_status_ok,grounded_ok,strict_semantic_ok,positive_claim,false_positive,semantic_positive,exact_code_positive,exact_code_grounded,exact_code_label_agreement
+A,Llama 3.1 8B Instruct,minimal,all,336,112,112,0,2.023,166,165,165,1,0,57,48,0,175
+A,Llama 3.1 8B Instruct,minimal,age_years,112,112,112,0,2.023,0,0,0,0,0,0,0,0,0
+A,Llama 3.1 8B Instruct,minimal,hypertension_history,112,112,112,0,2.023,75,74,74,1,0,37,37,0,75
+A,Llama 3.1 8B Instruct,minimal,type_2_diabetes_history,112,112,112,0,2.023,91,91,91,0,0,20,11,0,100
+A,Llama 3.1 8B Instruct,detailed,all,336,112,112,0,2.013,228,227,213,40,0,57,48,37,210
+A,Llama 3.1 8B Instruct,detailed,age_years,112,112,112,0,2.013,21,20,6,0,0,0,0,0,0
+A,Llama 3.1 8B Instruct,detailed,hypertension_history,112,112,112,0,2.013,102,102,102,27,0,37,37,27,102
+A,Llama 3.1 8B Instruct,detailed,type_2_diabetes_history,112,112,112,0,2.013,105,105,105,13,0,20,11,10,108
+B,Qwen2.5 7B Instruct,minimal,all,336,112,112,0,2.088,206,164,164,41,0,57,48,0,199
+B,Qwen2.5 7B Instruct,minimal,age_years,112,112,112,0,2.088,1,0,0,0,0,0,0,0,0
+B,Qwen2.5 7B Instruct,minimal,hypertension_history,112,112,112,0,2.088,101,75,75,26,0,37,37,0,101
+B,Qwen2.5 7B Instruct,minimal,type_2_diabetes_history,112,112,112,0,2.088,104,89,89,15,0,20,11,0,98
+B,Qwen2.5 7B Instruct,detailed,all,336,112,112,0,2.159,226,225,220,47,0,57,48,41,215
+B,Qwen2.5 7B Instruct,detailed,age_years,112,112,112,0,2.159,12,12,12,0,0,0,0,0,0
+B,Qwen2.5 7B Instruct,detailed,hypertension_history,112,112,112,0,2.159,108,107,107,33,0,37,37,32,108
+B,Qwen2.5 7B Instruct,detailed,type_2_diabetes_history,112,112,112,0,2.159,106,106,101,14,0,20,11,9,107
+C,MedGemma 2 26B,minimal,all,336,112,112,0,2.662,212,150,150,57,0,57,48,0,198
+C,MedGemma 2 26B,minimal,age_years,112,112,112,0,2.662,5,0,0,0,0,0,0,0,0
+C,MedGemma 2 26B,minimal,hypertension_history,112,112,112,0,2.662,112,75,75,37,0,37,37,0,112
+C,MedGemma 2 26B,minimal,type_2_diabetes_history,112,112,112,0,2.662,95,75,75,20,0,20,11,0,86
+C,MedGemma 2 26B,detailed,all,336,112,112,0,2.766,305,305,298,51,0,57,48,42,198
+C,MedGemma 2 26B,detailed,age_years,112,112,112,0,2.766,98,98,98,0,0,0,0,0,0
+C,MedGemma 2 26B,detailed,hypertension_history,112,112,112,0,2.766,106,106,106,31,0,37,37,31,106
+C,MedGemma 2 26B,detailed,type_2_diabetes_history,112,112,112,0,2.766,101,101,94,20,0,20,11,11,92
+D,GPT-OSS 20B,minimal,all,336,112,112,0,2.12,302,104,104,57,1,57,48,0,196
+D,GPT-OSS 20B,minimal,age_years,112,112,112,0,2.12,98,0,0,0,0,0,0,0,0
+D,GPT-OSS 20B,minimal,hypertension_history,112,112,112,0,2.12,112,53,53,37,0,37,37,0,112
+D,GPT-OSS 20B,minimal,type_2_diabetes_history,112,112,112,0,2.12,92,51,51,20,1,20,11,0,84
+D,GPT-OSS 20B,detailed,all,336,112,112,0,2.325,334,334,333,56,0,57,48,48,216
+D,GPT-OSS 20B,detailed,age_years,112,112,112,0,2.325,111,111,110,0,0,0,0,0,0
+D,GPT-OSS 20B,detailed,hypertension_history,112,112,112,0,2.325,112,112,112,37,0,37,37,37,112
+D,GPT-OSS 20B,detailed,type_2_diabetes_history,112,112,112,0,2.325,111,111,111,19,0,20,11,11,104

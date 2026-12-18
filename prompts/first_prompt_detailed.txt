@@ -1,0 +1,6 @@
+First Prompt: Detailed
+Read the synthetic FHIR records below. Extract age in completed years at the index encounter, history of hypertension, and documented type 2 diabetes anywhere in the supplied record. For each field, return status, value (an integer for age, true for a documented diagnosis, or null when unsupported), and evidence_refs in ResourceType/id form. Use only the supplied records.
+Calculate age from the birth date and encounter date. Subtract one year if the birthday has not yet occurred that year. Cite the patient and encounter IDs used to calculate age. For both hypertension and type 2 diabetes, count a condition only if the supplied record explicitly names the diagnosis or explicitly attributes a complication to it. Do not infer either diagnosis from an unlinked complication, medication, or lab value alone. Unspecified diabetes and prediabetes do not count as type 2 diabetes.
+If type 2 diabetes or hypertension is not documented in the supplied record, use not_documented for that field. None of these statuses proves absence of disease. Cite the supporting Condition/id for each documented diagnosis. Use an empty evidence_refs list when no supporting record exists.
+Return JSON
+FHIR input: <case JSON>

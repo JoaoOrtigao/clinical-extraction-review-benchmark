@@ -1,0 +1,13 @@
+services:
+  ollama:
+    build:
+      context: .
+      dockerfile: containers/Dockerfile
+    container_name: clinical-semantic-ollama
+    gpus: all
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - ollama_models:/root/.ollama
+volumes:
+  ollama_models:

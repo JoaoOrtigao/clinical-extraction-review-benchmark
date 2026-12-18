@@ -1,0 +1,54 @@
+{
+  "A": {
+    "manifest_sha256": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "name": "Llama 3.1 8B Instruct",
+    "ollama_tag": "llama3.1:8b-instruct-q4_K_M",
+    "options": {
+      "num_ctx": 32768,
+      "num_predict": 550,
+      "seed": 7,
+      "temperature": 0
+    },
+    "quantization": "Q4_K_M",
+    "think": null
+  },
+  "B": {
+    "manifest_sha256": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "name": "Qwen2.5 7B Instruct",
+    "ollama_tag": "qwen2.5:7b-instruct-q4_K_M",
+    "options": {
+      "num_ctx": 32768,
+      "num_predict": 550,
+      "seed": 7,
+      "temperature": 0
+    },
+    "quantization": "Q4_K_M",
+    "think": null
+  },
+  "C": {
+    "manifest_sha256": "7c9577954411d13ae9d9f489699b5b4fd516c767277222f25a1a57445feea42e",
+    "name": "MedGemma 2 26B",
+    "ollama_tag": "medgemma2:26b-q4_K_M",
+    "options": {
+      "num_ctx": 32768,
+      "num_predict": 550,
+      "seed": 7,
+      "temperature": 0
+    },
+    "quantization": "Q4_K_M",
+    "think": false
+  },
+  "D": {
+    "manifest_sha256": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "name": "GPT-OSS 20B",
+    "ollama_tag": "gpt-oss:20b",
+    "options": {
+      "num_ctx": 32768,
+      "num_predict": 550,
+      "seed": 7,
+      "temperature": 0
+    },
+    "quantization": "MXFP4",
+    "think": "low"
+  }
+}

@@ -1,0 +1,4 @@
+First Prompt: Minimal
+From the synthetic FHIR records, extract age in completed years, history of hypertension, and documented type 2 diabetes anywhere in the supplied record. For hypertension and type 2 diabetes, use not_documented for each diagnosis not documented in the supplied record.  Return JSON with status, value, and evidence_refs for each field. 
+FHIR input: <case JSON>
+
